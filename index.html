@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AYSO Region 1422 — Laguna Hills Soccer</title>
+  <meta name="description" content="AYSO Region 1422 provides youth soccer programs in Laguna Hills, CA. Everyone plays, balanced teams, positive coaching. Register today!">
+  <meta property="og:title" content="AYSO Region 1422 — Laguna Hills Soccer">
+  <meta property="og:description" content="Youth soccer for ages 4-18 in Laguna Hills. Everyone Plays!">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'ayso-blue': '#0033A0',
+            'ayso-gold': '#FFC72C',
+            'off-white': '#F5F5F5',
+          },
+          fontFamily: {
+            'headline': ['"Bebas Neue"', 'sans-serif'],
+            'subhead': ['"Montserrat"', 'sans-serif'],
+            'body': ['"Inter"', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body class="font-body bg-white safe-bottom">
+
+  <!-- ═══ Top Bar ═══ -->
+  <header class="fixed top-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-sm shadow-sm">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-4 py-3">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-ayso-blue rounded-full flex items-center justify-center">
+          <svg class="w-6 h-6 text-ayso-gold" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2 L14 8 L12 10 L10 8 Z M22 12 L16 14 L14 12 L16 10 Z M12 22 L10 16 L12 14 L14 16 Z M2 12 L8 10 L10 12 L8 14 Z M4.9 4.9 L10 8 L10 10 L8 10 Z M19.1 4.9 L14 8 L14 10 L16 10 Z" opacity="0.5"/></svg>
+        </div>
+        <div>
+          <span class="font-subhead font-bold text-ayso-blue text-sm leading-none block">AYSO</span>
+          <span class="text-xs text-gray-500 leading-none">Region 1422</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-8" aria-label="Desktop navigation">
+        <a href="index.html" class="font-subhead font-semibold text-ayso-blue text-sm hover:text-ayso-gold transition-colors">Home</a>
+        <a href="programs.html" class="font-subhead font-semibold text-gray-600 text-sm hover:text-ayso-blue transition-colors">Programs</a>
+        <a href="volunteers.html" class="font-subhead font-semibold text-gray-600 text-sm hover:text-ayso-blue transition-colors">Volunteers</a>
+        <a href="community.html" class="font-subhead font-semibold text-gray-600 text-sm hover:text-ayso-blue transition-colors">Community</a>
+      </nav>
+
+      <!-- CTA -->
+      <button onclick="openWizard()" class="bg-ayso-gold text-ayso-blue font-subhead font-bold text-sm px-4 py-2 rounded-full hover:bg-yellow-400 transition-colors">
+        Register
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══ Hero Section ═══ -->
+  <section class="hero-gradient min-h-[85vh] lg:min-h-[90vh] flex items-center justify-center pt-16 relative">
+    <div class="soccer-pattern"></div>
+    <div class="relative z-10 text-center px-6 max-w-2xl mx-auto">
+      <div class="mb-6">
+        <div class="w-20 h-20 mx-auto bg-white/10 backdrop-blur rounded-full flex items-center justify-center mb-6">
+          <svg class="w-12 h-12 text-ayso-gold" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 2 L14 8 L12 10 L10 8 Z M22 12 L16 14 L14 12 L16 10 Z M12 22 L10 16 L12 14 L14 16 Z M2 12 L8 10 L10 12 L8 14 Z M4.9 4.9 L10 8 L10 10 L8 10 Z M19.1 4.9 L14 8 L14 10 L16 10 Z" opacity="0.6"/></svg>
+        </div>
+      </div>
+      <h1 class="font-headline text-5xl md:text-7xl text-white tracking-wide mb-4">
+        Great Soccer Starts Here
+      </h1>
+      <p class="text-white/90 text-lg md:text-xl mb-8 font-body">
+        AYSO Region 1422 — Laguna Hills, CA<br>
+        <span class="text-ayso-gold font-medium">Youth soccer for ages 4–18. Everyone plays.</span>
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <button onclick="openWizard()" class="btn-primary bg-ayso-gold text-ayso-blue font-subhead font-bold text-lg px-8 py-4 rounded-full hover:bg-yellow-400 transition-all">
+          Register a Player
+        </button>
+        <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="border-2 border-white text-white font-subhead font-bold text-lg px-8 py-4 rounded-full hover:bg-white/10 transition-all text-center">
+          Returning Families
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Counters Section ═══ -->
+  <section class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="grid grid-cols-3 gap-6 text-center stagger-children">
+        <div class="animate-on-scroll">
+          <div class="text-4xl md:text-5xl font-headline text-ayso-blue" data-count="500">0</div>
+          <div class="text-sm md:text-base text-gray-600 mt-1 font-medium">Players</div>
+        </div>
+        <div class="animate-on-scroll">
+          <div class="text-4xl md:text-5xl font-headline text-ayso-blue">100%</div>
+          <div class="text-sm md:text-base text-gray-600 mt-1 font-medium">Volunteer Run</div>
+        </div>
+        <div class="animate-on-scroll">
+          <div class="text-4xl md:text-5xl font-headline text-ayso-gold" data-count="6">0</div>
+          <div class="text-sm md:text-base text-gray-600 mt-1 font-medium">Core Philosophies</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Six Philosophies ═══ -->
+  <section class="py-16 bg-off-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="font-headline text-3xl md:text-4xl text-ayso-blue text-center mb-4 tracking-wide">Our Six Philosophies</h2>
+      <p class="text-gray-600 text-center mb-12 max-w-xl mx-auto">The principles that make AYSO different from every other youth sports organization.</p>
+
+      <div class="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 stagger-children">
+        <!-- Everyone Plays -->
+        <div class="animate-on-scroll bg-white rounded-2xl p-5 md:p-6 shadow-sm card-hover">
+          <div class="w-12 h-12 bg-ayso-blue/10 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-6 h-6 text-ayso-blue" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 class="font-subhead font-bold text-sm md:text-base text-ayso-blue mb-1">Everyone Plays&reg;</h3>
+          <p class="text-xs md:text-sm text-gray-600 leading-relaxed">Every player on every team plays at least 50% of every game. No one sits on the bench.</p>
+        </div>
+
+        <!-- Balanced Teams -->
+        <div class="animate-on-scroll bg-white rounded-2xl p-5 md:p-6 shadow-sm card-hover">
+          <div class="w-12 h-12 bg-ayso-gold/20 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-6 h-6 text-ayso-blue" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/><circle cx="7" cy="6" r="2" fill="currentColor"/><circle cx="17" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="18" r="2" fill="currentColor"/></svg>
+          </div>
+          <h3 class="font-subhead font-bold text-sm md:text-base text-ayso-blue mb-1">Balanced Teams</h3>
+          <p class="text-xs md:text-sm text-gray-600 leading-relaxed">Teams are formed as evenly as possible each year. Better competition, more fun for everyone.</p>
+        </div>
+
+        <!-- Open Registration -->
+        <div class="animate-on-scroll bg-white rounded-2xl p-5 md:p-6 shadow-sm card-hover">
+          <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-6 h-6 text-green-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+          </div>
+          <h3 class="font-subhead font-bold text-sm md:text-base text-ayso-blue mb-1">Open Registration</h3>
+          <p class="text-xs md:text-sm text-gray-600 leading-relaxed">Open to all children ages 4–19. No tryouts, no one gets cut. Enthusiasm is the only requirement.</p>
+        </div>
+
+        <!-- Positive Coaching -->
+        <div class="animate-on-scroll bg-white rounded-2xl p-5 md:p-6 shadow-sm card-hover">
+          <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-6 h-6 text-blue-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3 class="font-subhead font-bold text-sm md:text-base text-ayso-blue mb-1">Positive Coaching</h3>
+          <p class="text-xs md:text-sm text-gray-600 leading-relaxed">Encouragement over criticism. Our coaches create a positive experience for every child.</p>
+        </div>
+
+        <!-- Good Sportsmanship -->
+        <div class="animate-on-scroll bg-white rounded-2xl p-5 md:p-6 shadow-sm card-hover">
+          <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-6 h-6 text-purple-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10l1 7H6L7 4z"/><path d="M12 4v7"/></svg>
+          </div>
+          <h3 class="font-subhead font-bold text-sm md:text-base text-ayso-blue mb-1">Good Sportsmanship</h3>
+          <p class="text-xs md:text-sm text-gray-600 leading-relaxed">A safe, fair, fun environment based on mutual respect — not a win-at-all-costs attitude.</p>
+        </div>
+
+        <!-- Player Development -->
+        <div class="animate-on-scroll bg-white rounded-2xl p-5 md:p-6 shadow-sm card-hover">
+          <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-6 h-6 text-orange-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3 class="font-subhead font-bold text-sm md:text-base text-ayso-blue mb-1">Player Development</h3>
+          <p class="text-xs md:text-sm text-gray-600 leading-relaxed">Every player develops skills to their fullest potential — individually and as part of a team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Quick Info ═══ -->
+  <section class="py-12 bg-white">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Fields -->
+        <div class="text-center md:text-left">
+          <h3 class="font-subhead font-bold text-ayso-blue text-sm mb-2">Our Fields</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            <a href="https://maps.google.com/?q=25100+Earhart+Rd+Laguna+Hills+CA+92653" target="_blank" rel="noopener" class="hover:text-ayso-blue underline decoration-gray-300">Lomarena Elementary</a><br>
+            <a href="https://maps.google.com/?q=25661+Paseo+De+Valencia+Laguna+Hills+CA+92653" target="_blank" rel="noopener" class="hover:text-ayso-blue underline decoration-gray-300">Valencia Elementary</a>
+          </p>
+        </div>
+
+        <!-- Contact -->
+        <div class="text-center md:text-left">
+          <h3 class="font-subhead font-bold text-ayso-blue text-sm mb-2">Contact Us</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            <a href="tel:+17143157450" class="hover:text-ayso-blue">(714) 315-7450</a><br>
+            <a href="mailto:rc@ayso1422.org" class="hover:text-ayso-blue underline decoration-gray-300">rc@ayso1422.org</a>
+          </p>
+        </div>
+
+        <!-- Season -->
+        <div class="text-center md:text-left">
+          <h3 class="font-subhead font-bold text-ayso-blue text-sm mb-2">Season Info</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            Fall Core: Sep – Nov<br>
+            Spring Select: Feb – May
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Registration Wizard Modal ═══ -->
+  <div id="wizard-backdrop" class="wizard-backdrop" role="dialog" aria-modal="true" aria-label="Player Registration">
+    <div class="wizard-panel" id="wizard-panel">
+      <!-- Header -->
+      <div class="sticky top-0 bg-white z-10 px-6 pt-5 pb-4 border-b border-gray-100">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="font-subhead font-bold text-ayso-blue text-lg">Register a Player</h2>
+          <button onclick="closeWizard()" class="w-8 h-8 flex items-center justify-center rounded-full hover:bg-gray-100 transition-colors" aria-label="Close registration">
+            <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <!-- Progress -->
+        <div class="flex items-center gap-2 mb-1">
+          <span class="text-xs text-gray-500 font-medium">Step <span id="wizard-current">1</span> of 4</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="wizard-progress" style="width: 25%"></div>
+        </div>
+      </div>
+
+      <!-- Step 1: Parent Info -->
+      <div class="wizard-step active p-6" id="step-1" data-step="1">
+        <h3 class="font-subhead font-bold text-lg mb-1">Parent / Guardian</h3>
+        <p class="text-sm text-gray-500 mb-6">We'll use this to get started. You'll complete official registration on our partner site.</p>
+
+        <div class="space-y-4">
+          <div>
+            <label class="form-label" for="parent-name">Full Name *</label>
+            <input type="text" id="parent-name" class="form-input" placeholder="Jane Smith" required>
+          </div>
+          <div>
+            <label class="form-label" for="parent-email">Email *</label>
+            <input type="email" id="parent-email" class="form-input" placeholder="jane@example.com" required>
+          </div>
+          <div>
+            <label class="form-label" for="parent-phone">Phone</label>
+            <input type="tel" id="parent-phone" class="form-input" placeholder="(949) 555-0123">
+          </div>
+        </div>
+
+        <div class="mt-8">
+          <button onclick="wizardNext()" class="w-full bg-ayso-blue text-white font-subhead font-bold py-3 rounded-xl hover:bg-blue-800 transition-colors">
+            Next: Player Info
+          </button>
+        </div>
+      </div>
+
+      <!-- Step 2: Player Info -->
+      <div class="wizard-step p-6" id="step-2" data-step="2">
+        <h3 class="font-subhead font-bold text-lg mb-1">Player Information</h3>
+        <p class="text-sm text-gray-500 mb-6">Tell us about your young athlete.</p>
+
+        <div class="space-y-4">
+          <div>
+            <label class="form-label" for="player-name">Player's Name *</label>
+            <input type="text" id="player-name" class="form-input" placeholder="Alex Smith" required>
+          </div>
+          <div>
+            <label class="form-label" for="player-dob">Date of Birth *</label>
+            <input type="date" id="player-dob" class="form-input" required>
+          </div>
+          <div>
+            <label class="form-label">Gender *</label>
+            <div class="flex gap-3 mt-1">
+              <label class="flex items-center gap-2 px-4 py-2 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-ayso-blue transition-colors">
+                <input type="radio" name="player-gender" value="male" class="accent-ayso-blue"> <span class="text-sm">Male</span>
+              </label>
+              <label class="flex items-center gap-2 px-4 py-2 border-2 border-gray-200 rounded-lg cursor-pointer hover:border-ayso-blue transition-colors">
+                <input type="radio" name="player-gender" value="female" class="accent-ayso-blue"> <span class="text-sm">Female</span>
+              </label>
+            </div>
+          </div>
+          <div class="bg-blue-50 rounded-xl p-4 text-sm text-ayso-blue">
+            <strong>Age Groups:</strong> 5U (4–5), 8U (6–8), 10U (8–10), 12U (10–12), 14U (12–14), 16U (14–16), 18U (16–18)
+          </div>
+        </div>
+
+        <div class="mt-8 flex gap-3">
+          <button onclick="wizardBack()" class="flex-1 border-2 border-gray-200 text-gray-600 font-subhead font-bold py-3 rounded-xl hover:bg-gray-50 transition-colors">Back</button>
+          <button onclick="wizardNext()" class="flex-[2] bg-ayso-blue text-white font-subhead font-bold py-3 rounded-xl hover:bg-blue-800 transition-colors">Next: Volunteering</button>
+        </div>
+      </div>
+
+      <!-- Step 3: Volunteer Ask -->
+      <div class="wizard-step p-6" id="step-3" data-step="3">
+        <h3 class="font-subhead font-bold text-lg mb-1">Volunteer With Us</h3>
+        <p class="text-sm text-gray-500 mb-6">AYSO is 100% volunteer-run. Every family is asked to help — pick what interests you!</p>
+
+        <div class="space-y-3">
+          <label class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl cursor-pointer hover:bg-gray-100 transition-colors">
+            <input type="checkbox" value="coach" class="mt-0.5 accent-ayso-blue volunteer-check">
+            <div>
+              <span class="font-medium text-sm">Head Coach or Assistant</span>
+              <p class="text-xs text-gray-500 mt-0.5">Lead practices & games. Training provided!</p>
+            </div>
+          </label>
+          <label class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl cursor-pointer hover:bg-gray-100 transition-colors">
+            <input type="checkbox" value="referee" class="mt-0.5 accent-ayso-blue volunteer-check">
+            <div>
+              <span class="font-medium text-sm">Referee</span>
+              <p class="text-xs text-gray-500 mt-0.5">Officiate games. Certification course included.</p>
+            </div>
+          </label>
+          <label class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl cursor-pointer hover:bg-gray-100 transition-colors">
+            <input type="checkbox" value="team-parent" class="mt-0.5 accent-ayso-blue volunteer-check">
+            <div>
+              <span class="font-medium text-sm">Team Parent</span>
+              <p class="text-xs text-gray-500 mt-0.5">Coordinate snacks, communication & logistics.</p>
+            </div>
+          </label>
+          <label class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl cursor-pointer hover:bg-gray-100 transition-colors">
+            <input type="checkbox" value="field" class="mt-0.5 accent-ayso-blue volunteer-check">
+            <div>
+              <span class="font-medium text-sm">Field Setup / Game Day</span>
+              <p class="text-xs text-gray-500 mt-0.5">Help set up fields, manage parking, or run the snack bar.</p>
+            </div>
+          </label>
+        </div>
+
+        <div class="mt-8 flex gap-3">
+          <button onclick="wizardBack()" class="flex-1 border-2 border-gray-200 text-gray-600 font-subhead font-bold py-3 rounded-xl hover:bg-gray-50 transition-colors">Back</button>
+          <button onclick="wizardNext()" class="flex-[2] bg-ayso-blue text-white font-subhead font-bold py-3 rounded-xl hover:bg-blue-800 transition-colors">Next: Complete</button>
+        </div>
+      </div>
+
+      <!-- Step 4: Handoff -->
+      <div class="wizard-step p-6" id="step-4" data-step="4">
+        <div class="text-center mb-6">
+          <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="font-subhead font-bold text-xl mb-2">Almost There!</h3>
+          <p class="text-sm text-gray-600">You're ready to complete registration on our secure partner site, Sports Connect by Stack Sports.</p>
+        </div>
+
+        <div class="bg-gray-50 rounded-xl p-4 mb-6">
+          <h4 class="font-medium text-sm mb-2">What happens next:</h4>
+          <ul class="text-sm text-gray-600 space-y-2">
+            <li class="flex items-start gap-2">
+              <span class="text-ayso-gold font-bold">1.</span>
+              Create or log in to your Sports Connect account
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-ayso-gold font-bold">2.</span>
+              Select your player's division and program
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-ayso-gold font-bold">3.</span>
+              Complete payment securely online
+            </li>
+          </ul>
+        </div>
+
+        <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="block w-full bg-ayso-gold text-ayso-blue font-subhead font-bold text-lg py-4 rounded-xl hover:bg-yellow-400 transition-colors text-center">
+          Proceed to Secure Checkout
+        </a>
+
+        <div class="mt-4 flex gap-3">
+          <button onclick="wizardBack()" class="flex-1 border-2 border-gray-200 text-gray-600 font-subhead font-bold py-3 rounded-xl hover:bg-gray-50 transition-colors">Back</button>
+          <button onclick="closeWizard()" class="flex-1 border-2 border-gray-200 text-gray-600 font-subhead font-bold py-3 rounded-xl hover:bg-gray-50 transition-colors">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ Footer ═══ -->
+  <footer class="bg-ayso-blue text-white py-12">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <h4 class="font-subhead font-bold text-ayso-gold text-sm mb-3">AYSO Region 1422</h4>
+          <p class="text-sm text-white/70 leading-relaxed">
+            23016 Lake Forest Dr, Ste A<br>
+            PMB 151<br>
+            Laguna Hills, CA 92653
+          </p>
+        </div>
+        <div>
+          <h4 class="font-subhead font-bold text-ayso-gold text-sm mb-3">Get in Touch</h4>
+          <p class="text-sm text-white/70 leading-relaxed">
+            <a href="tel:+17143157450" class="hover:text-white transition-colors">(714) 315-7450</a><br>
+            <a href="mailto:rc@ayso1422.org" class="hover:text-white transition-colors">rc@ayso1422.org</a>
+          </p>
+        </div>
+        <div>
+          <h4 class="font-subhead font-bold text-ayso-gold text-sm mb-3">Links</h4>
+          <p class="text-sm text-white/70 leading-relaxed">
+            <a href="https://www.ayso.org/" target="_blank" rel="noopener" class="hover:text-white transition-colors">AYSO National</a><br>
+            <a href="https://www.facebook.com/ayso1422/" target="_blank" rel="noopener" class="hover:text-white transition-colors">Facebook</a><br>
+            <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="hover:text-white transition-colors">Sports Connect</a>
+          </p>
+        </div>
+      </div>
+      <div class="border-t border-white/20 mt-8 pt-6 text-center text-xs text-white/50">
+        &copy; 2026 AYSO Region 1422 — Laguna Hills, CA. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ Bottom Navigation (Mobile) ═══ -->
+  <nav class="bottom-nav lg:hidden" aria-label="Main navigation">
+    <div class="flex items-center justify-around py-2">
+      <a href="index.html" class="active flex flex-col items-center gap-0.5 px-3 py-1 text-xs font-medium" aria-current="page">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        Home
+      </a>
+      <a href="programs.html" class="flex flex-col items-center gap-0.5 px-3 py-1 text-xs font-medium">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2 L14 8 L12 10 L10 8 Z M22 12 L16 14 L14 12 L16 10 Z M12 22 L10 16 L12 14 L14 16 Z M2 12 L8 10 L10 12 L8 14 Z" opacity="0.5"/></svg>
+        Programs
+      </a>
+      <a href="volunteers.html" class="flex flex-col items-center gap-0.5 px-3 py-1 text-xs font-medium">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Volunteers
+      </a>
+      <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="flex flex-col items-center gap-0.5 px-3 py-1 text-xs font-medium">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+        Login
+      </a>
+    </div>
+  </nav>
+
+  <!-- Scripts -->
+  <script src="js/nav.js" defer></script>
+  <script src="js/counters.js" defer></script>
+  <script src="js/wizard.js" defer></script>
+</body>
+</html>

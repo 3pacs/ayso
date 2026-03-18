@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volunteers & Safety — AYSO Region 1422</title>
+  <meta name="description" content="AYSO Region 1422 is 100% volunteer-run. Learn about coaching, refereeing, and safety requirements.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { 'ayso-blue': '#0033A0', 'ayso-gold': '#FFC72C', 'off-white': '#F5F5F5' },
+          fontFamily: { 'headline': ['"Bebas Neue"', 'sans-serif'], 'subhead': ['"Montserrat"', 'sans-serif'], 'body': ['"Inter"', 'sans-serif'] },
+        },
+      },
+    }
+  </script>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body class="font-body bg-white safe-bottom">
+
+  <!-- ═══ Top Bar ═══ -->
+  <header class="fixed top-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-sm shadow-sm">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-4 py-3">
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-ayso-blue rounded-full flex items-center justify-center">
+          <svg class="w-6 h-6 text-ayso-gold" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2 L14 8 L12 10 L10 8 Z M22 12 L16 14 L14 12 L16 10 Z M12 22 L10 16 L12 14 L14 16 Z M2 12 L8 10 L10 12 L8 14 Z M4.9 4.9 L10 8 L10 10 L8 10 Z M19.1 4.9 L14 8 L14 10 L16 10 Z" opacity="0.5"/></svg>
+        </div>
+        <div>
+          <span class="font-subhead font-bold text-ayso-blue text-sm leading-none block">AYSO</span>
+          <span class="text-xs text-gray-500 leading-none">Region 1422</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="index.html" class="font-subhead font-semibold text-gray-600 text-sm hover:text-ayso-blue transition-colors">Home</a>
+        <a href="programs.html" class="font-subhead font-semibold text-gray-600 text-sm hover:text-ayso-blue transition-colors">Programs</a>
+        <a href="volunteers.html" class="font-subhead font-semibold text-ayso-blue text-sm hover:text-ayso-gold transition-colors">Volunteers</a>
+        <a href="community.html" class="font-subhead font-semibold text-gray-600 text-sm hover:text-ayso-blue transition-colors">Community</a>
+      </nav>
+      <a href="index.html" class="bg-ayso-gold text-ayso-blue font-subhead font-bold text-sm px-4 py-2 rounded-full hover:bg-yellow-400 transition-colors">Register</a>
+    </div>
+  </header>
+
+  <!-- ═══ Page Header ═══ -->
+  <section class="pt-24 pb-8 bg-off-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <h1 class="font-headline text-4xl md:text-5xl text-ayso-blue tracking-wide">Volunteers & Safety</h1>
+      <p class="text-gray-600 mt-2 max-w-lg">AYSO is 100% volunteer-run. Every family makes a difference — and we make it easy to get involved.</p>
+    </div>
+  </section>
+
+  <!-- ═══ Volunteer Call-Out ═══ -->
+  <section class="py-8 bg-off-white">
+    <div class="max-w-3xl mx-auto px-6">
+      <div class="bg-ayso-blue rounded-2xl p-6 md:p-8 text-white text-center animate-on-scroll">
+        <h2 class="font-headline text-3xl tracking-wide mb-2">Every Family Volunteers</h2>
+        <p class="text-white/80 text-sm mb-6">From coaching to snack duty — there's a role for everyone. No experience needed. We provide all training.</p>
+        <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="inline-block bg-ayso-gold text-ayso-blue font-subhead font-bold text-sm px-6 py-3 rounded-full hover:bg-yellow-400 transition-colors">Sign Up to Volunteer</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Role Accordions ═══ -->
+  <section class="py-12 bg-white">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="font-headline text-3xl text-ayso-blue mb-6 tracking-wide">Volunteer Roles</h2>
+
+      <div class="space-y-3 stagger-children">
+        <!-- Head Coach -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden animate-on-scroll">
+          <button class="accordion-trigger w-full flex items-center justify-between p-5 text-left hover:bg-gray-50 transition-colors" aria-expanded="false" aria-controls="acc-coach">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 bg-ayso-blue/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-ayso-blue" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+              <div>
+                <h3 class="font-subhead font-bold text-ayso-blue">Head Coach / Assistant Coach</h3>
+                <p class="text-xs text-gray-500 mt-0.5">2–4 hrs/week &middot; Training provided</p>
+              </div>
+            </div>
+            <svg class="w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="accordion-content px-5" id="acc-coach">
+            <p class="text-sm text-gray-600 leading-relaxed mb-3">Lead your child's team! Head coaches run 1–2 practices per week and manage Saturday game-day lineups. Assistant coaches support the head coach at practices and games.</p>
+            <ul class="text-sm text-gray-600 space-y-1 mb-3">
+              <li><strong>Time:</strong> ~2–4 hours/week during season</li>
+              <li><strong>Training:</strong> Free AYSO coaching certification (online + in-person)</li>
+              <li><strong>Requirements:</strong> Background check, SafeSport, Safe Haven</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Referee -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden animate-on-scroll">
+          <button class="accordion-trigger w-full flex items-center justify-between p-5 text-left hover:bg-gray-50 transition-colors" aria-expanded="false" aria-controls="acc-ref">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 bg-ayso-gold/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-ayso-blue" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><line x1="12" y1="6" x2="12" y2="18"/></svg>
+              </div>
+              <div>
+                <h3 class="font-subhead font-bold text-ayso-blue">Referee</h3>
+                <p class="text-xs text-gray-500 mt-0.5">2–3 hrs/week &middot; Certification provided</p>
+              </div>
+            </div>
+            <svg class="w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="accordion-content px-5" id="acc-ref">
+            <p class="text-sm text-gray-600 leading-relaxed mb-3">Officiate Saturday games. AYSO provides free referee certification clinics — no prior experience needed. Start with younger divisions and work your way up.</p>
+            <ul class="text-sm text-gray-600 space-y-1 mb-3">
+              <li><strong>Time:</strong> ~2–3 hours on Saturdays</li>
+              <li><strong>Training:</strong> Free referee certification (online + field session)</li>
+              <li><strong>Requirements:</strong> Background check, SafeSport, Safe Haven</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Team Parent -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden animate-on-scroll">
+          <button class="accordion-trigger w-full flex items-center justify-between p-5 text-left hover:bg-gray-50 transition-colors" aria-expanded="false" aria-controls="acc-tp">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-green-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+              </div>
+              <div>
+                <h3 class="font-subhead font-bold text-ayso-blue">Team Parent</h3>
+                <p class="text-xs text-gray-500 mt-0.5">1–2 hrs/week &middot; No training required</p>
+              </div>
+            </div>
+            <svg class="w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="accordion-content px-5" id="acc-tp">
+            <p class="text-sm text-gray-600 leading-relaxed mb-3">The team organizer! Coordinate snack schedules, send game reminders, help distribute uniforms, and keep families informed throughout the season.</p>
+            <ul class="text-sm text-gray-600 space-y-1 mb-3">
+              <li><strong>Time:</strong> ~1–2 hours/week (mostly messaging)</li>
+              <li><strong>Training:</strong> No formal training needed</li>
+              <li><strong>Requirements:</strong> Background check</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Board Member -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden animate-on-scroll">
+          <button class="accordion-trigger w-full flex items-center justify-between p-5 text-left hover:bg-gray-50 transition-colors" aria-expanded="false" aria-controls="acc-board">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 bg-purple-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-purple-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              </div>
+              <div>
+                <h3 class="font-subhead font-bold text-ayso-blue">Board Member</h3>
+                <p class="text-xs text-gray-500 mt-0.5">Varies &middot; Leadership role</p>
+              </div>
+            </div>
+            <svg class="w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="accordion-content px-5" id="acc-board">
+            <p class="text-sm text-gray-600 leading-relaxed mb-3">Help run the region! Board positions include Regional Commissioner, Registrar, Coach Administrator, Referee Administrator, Safety Director, and more.</p>
+            <ul class="text-sm text-gray-600 space-y-1 mb-3">
+              <li><strong>Time:</strong> Varies by position; monthly board meetings</li>
+              <li><strong>Training:</strong> AYSO management courses available</li>
+              <li><strong>Contact:</strong> <a href="mailto:rc@ayso1422.org" class="text-ayso-blue underline">rc@ayso1422.org</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Field Setup -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden animate-on-scroll">
+          <button class="accordion-trigger w-full flex items-center justify-between p-5 text-left hover:bg-gray-50 transition-colors" aria-expanded="false" aria-controls="acc-field">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-orange-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="12" y1="3" x2="12" y2="21"/></svg>
+              </div>
+              <div>
+                <h3 class="font-subhead font-bold text-ayso-blue">Field Setup / Game Day</h3>
+                <p class="text-xs text-gray-500 mt-0.5">Saturday mornings &middot; Easy & fun</p>
+              </div>
+            </div>
+            <svg class="w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="accordion-content px-5" id="acc-field">
+            <p class="text-sm text-gray-600 leading-relaxed mb-3">Help set up goals, lines, and corner flags on Saturday mornings, or assist with parking, the snack bar, or the equipment shed. A great way to contribute without a weekly commitment.</p>
+            <ul class="text-sm text-gray-600 space-y-1 mb-3">
+              <li><strong>Time:</strong> Saturday mornings before games (~1 hour)</li>
+              <li><strong>Training:</strong> None needed — we'll show you what to do</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Safety Compliance ═══ -->
+  <section class="py-12 bg-off-white">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="font-headline text-3xl text-ayso-blue mb-2 tracking-wide">Safety Requirements</h2>
+      <p class="text-gray-600 text-sm mb-8">All volunteers who interact with children must complete these requirements before the season starts.</p>
+
+      <div class="bg-white rounded-2xl p-6 shadow-sm">
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+              <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div>
+              <h4 class="font-subhead font-bold text-sm text-ayso-blue">Live Scan Background Check (AB 506)</h4>
+              <p class="text-xs text-gray-600 mt-0.5">California law requires fingerprint-based background checks for all youth sports volunteers. Contact the region for a Live Scan form.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+              <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div>
+              <h4 class="font-subhead font-bold text-sm text-ayso-blue">SafeSport Training</h4>
+              <p class="text-xs text-gray-600 mt-0.5">Online course covering abuse awareness and prevention. <a href="https://safesport.org/training-and-education/" target="_blank" rel="noopener" class="text-ayso-blue underline">Take the course at safesport.org</a></p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+              <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div>
+              <h4 class="font-subhead font-bold text-sm text-ayso-blue">AYSO Safe Haven</h4>
+              <p class="text-xs text-gray-600 mt-0.5">AYSO's own child safety and risk management training. <a href="https://ayso.org/safe-haven-safesport/" target="_blank" rel="noopener" class="text-ayso-blue underline">Learn more at ayso.org</a></p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+              <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div>
+              <h4 class="font-subhead font-bold text-sm text-ayso-blue">Concussion & Sudden Cardiac Arrest</h4>
+              <p class="text-xs text-gray-600 mt-0.5">California requires concussion awareness and SCA training for youth sports coaches. Free online courses available through the CDC and NFHS.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 bg-ayso-gold/20 rounded-xl p-5 border border-ayso-gold/30">
+        <p class="text-sm text-ayso-blue font-medium">
+          <strong>Questions?</strong> Contact our Safety Director at <a href="mailto:rc@ayso1422.org" class="underline">rc@ayso1422.org</a> or call <a href="tel:+17143157450" class="underline">(714) 315-7450</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Footer ═══ -->
+  <footer class="bg-ayso-blue text-white py-12">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <h4 class="font-subhead font-bold text-ayso-gold text-sm mb-3">AYSO Region 1422</h4>
+          <p class="text-sm text-white/70 leading-relaxed">23016 Lake Forest Dr, Ste A<br>PMB 151<br>Laguna Hills, CA 92653</p>
+        </div>
+        <div>
+          <h4 class="font-subhead font-bold text-ayso-gold text-sm mb-3">Get in Touch</h4>
+          <p class="text-sm text-white/70 leading-relaxed">
+            <a href="tel:+17143157450" class="hover:text-white transition-colors">(714) 315-7450</a><br>
+            <a href="mailto:rc@ayso1422.org" class="hover:text-white transition-colors">rc@ayso1422.org</a>
+          </p>
+        </div>
+        <div>
+          <h4 class="font-subhead font-bold text-ayso-gold text-sm mb-3">Links</h4>
+          <p class="text-sm text-white/70 leading-relaxed">
+            <a href="https://www.ayso.org/" target="_blank" rel="noopener" class="hover:text-white transition-colors">AYSO National</a><br>
+            <a href="https://www.facebook.com/ayso1422/" target="_blank" rel="noopener" class="hover:text-white transition-colors">Facebook</a><br>
+            <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="hover:text-white transition-colors">Sports Connect</a>
+          </p>
+        </div>
+      </div>
+      <div class="border-t border-white/20 mt-8 pt-6 text-center text-xs text-white/50">&copy; 2026 AYSO Region 1422 — Laguna Hills, CA. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- ═══ Bottom Navigation (Mobile) ═══ -->
+  <nav class="bottom-nav lg:hidden" aria-label="Main navigation">
+    <div class="flex items-center justify-around py-2">
+      <a href="index.html" class="flex flex-col items-center gap-0.5 px-3 py-1 text-xs font-medium">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        Home
+      </a>
+      <a href="programs.html" class="flex flex-col items-center gap-0.5 px-3 py-1 text-xs font-medium">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2 L14 8 L12 10 L10 8 Z M22 12 L16 14 L14 12 L16 10 Z M12 22 L10 16 L12 14 L14 16 Z M2 12 L8 10 L10 12 L8 14 Z" opacity="0.5"/></svg>
+        Programs
+      </a>
+      <a href="volunteers.html" class="active flex flex-col items-center gap-0.5 px-3 py-1 text-xs font-medium" aria-current="page">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Volunteers
+      </a>
+      <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="flex flex-col items-center gap-0.5 px-3 py-1 text-xs font-medium">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+        Login
+      </a>
+    </div>
+  </nav>
+
+  <script src="js/nav.js" defer></script>
+  <script src="js/accordions.js" defer></script>
+</body>
+</html>

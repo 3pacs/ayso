@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs — AYSO Region 1422</title>
+  <meta name="description" content="Explore AYSO Region 1422 programs: 5U Jamboree, Fall Core, Spring Select, Summer Futsal, Advanced Play, and EPIC camps.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { 'ayso-blue': '#0033A0', 'ayso-gold': '#FFC72C', 'off-white': '#F5F5F5' },
+          fontFamily: { 'headline': ['"Bebas Neue"', 'sans-serif'], 'subhead': ['"Montserrat"', 'sans-serif'], 'body': ['"Inter"', 'sans-serif'] },
+        },
+      },
+    }
+  </script>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body class="font-body bg-white safe-bottom">
+
+  <!-- ═══ Top Bar ═══ -->
+  <header class="fixed top-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-sm shadow-sm">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-4 py-3">
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-ayso-blue rounded-full flex items-center justify-center">
+          <svg class="w-6 h-6 text-ayso-gold" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2 L14 8 L12 10 L10 8 Z M22 12 L16 14 L14 12 L16 10 Z M12 22 L10 16 L12 14 L14 16 Z M2 12 L8 10 L10 12 L8 14 Z M4.9 4.9 L10 8 L10 10 L8 10 Z M19.1 4.9 L14 8 L14 10 L16 10 Z" opacity="0.5"/></svg>
+        </div>
+        <div>
+          <span class="font-subhead font-bold text-ayso-blue text-sm leading-none block">AYSO</span>
+          <span class="text-xs text-gray-500 leading-none">Region 1422</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="index.html" class="font-subhead font-semibold text-gray-600 text-sm hover:text-ayso-blue transition-colors">Home</a>
+        <a href="programs.html" class="font-subhead font-semibold text-ayso-blue text-sm hover:text-ayso-gold transition-colors">Programs</a>
+        <a href="volunteers.html" class="font-subhead font-semibold text-gray-600 text-sm hover:text-ayso-blue transition-colors">Volunteers</a>
+        <a href="community.html" class="font-subhead font-semibold text-gray-600 text-sm hover:text-ayso-blue transition-colors">Community</a>
+      </nav>
+      <a href="index.html#wizard-backdrop" onclick="if(typeof openWizard==='function'){openWizard();return false;}" class="bg-ayso-gold text-ayso-blue font-subhead font-bold text-sm px-4 py-2 rounded-full hover:bg-yellow-400 transition-colors">
+        Register
+      </a>
+    </div>
+  </header>
+
+  <!-- ═══ Page Header ═══ -->
+  <section class="pt-24 pb-8 bg-off-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <h1 class="font-headline text-4xl md:text-5xl text-ayso-blue tracking-wide">Our Programs</h1>
+      <p class="text-gray-600 mt-2 max-w-lg">From first-timers to competitive players — we have a program for every age and skill level.</p>
+    </div>
+  </section>
+
+  <!-- ═══ Program Carousel ═══ -->
+  <section class="py-8 bg-off-white" role="region" aria-label="Programs carousel" aria-roledescription="carousel">
+    <div class="max-w-6xl mx-auto relative">
+      <!-- Arrow buttons (desktop) -->
+      <button class="carousel-prev hidden md:flex absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white shadow-lg rounded-full items-center justify-center hover:bg-gray-50 transition-colors" aria-label="Previous program">
+        <svg class="w-5 h-5 text-ayso-blue" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"/></svg>
+      </button>
+      <button class="carousel-next hidden md:flex absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white shadow-lg rounded-full items-center justify-center hover:bg-gray-50 transition-colors" aria-label="Next program">
+        <svg class="w-5 h-5 text-ayso-blue" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+
+      <div class="carousel-track px-6">
+        <!-- 5U Jamboree -->
+        <div class="carousel-card bg-white rounded-2xl shadow-sm overflow-hidden card-hover">
+          <div class="h-40 bg-gradient-to-br from-green-400 to-emerald-600 flex items-center justify-center">
+            <svg class="w-16 h-16 text-white/80" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          </div>
+          <div class="p-5">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-xs font-bold bg-green-100 text-green-800 px-2 py-0.5 rounded-full">Ages 4–5</span>
+            </div>
+            <h3 class="font-subhead font-bold text-lg text-ayso-blue">5U Jamboree</h3>
+            <p class="text-sm text-gray-600 mt-1 mb-4">Introduction to soccer through play. Fun activities, basic skills, and team interaction in a low-pressure environment.</p>
+            <div class="text-xs text-gray-500 mb-3">Fall & Spring seasons</div>
+            <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="inline-block bg-ayso-gold text-ayso-blue font-subhead font-bold text-sm px-5 py-2 rounded-full hover:bg-yellow-400 transition-colors">Register</a>
+          </div>
+        </div>
+
+        <!-- Fall Core -->
+        <div class="carousel-card bg-white rounded-2xl shadow-sm overflow-hidden card-hover">
+          <div class="h-40 bg-gradient-to-br from-ayso-blue to-blue-800 flex items-center justify-center">
+            <svg class="w-16 h-16 text-ayso-gold/80" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 2 L14 8 L12 10 L10 8 Z M22 12 L16 14 L14 12 L16 10 Z M12 22 L10 16 L12 14 L14 16 Z M2 12 L8 10 L10 12 L8 14 Z" opacity="0.6"/></svg>
+          </div>
+          <div class="p-5">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-xs font-bold bg-blue-100 text-ayso-blue px-2 py-0.5 rounded-full">Ages 5–18</span>
+              <span class="text-xs font-bold bg-ayso-gold/30 text-ayso-blue px-2 py-0.5 rounded-full">Core</span>
+            </div>
+            <h3 class="font-subhead font-bold text-lg text-ayso-blue">Fall Core Season</h3>
+            <p class="text-sm text-gray-600 mt-1 mb-4">Our main season. Balanced teams, weekly practices, and Saturday games. The heart of AYSO.</p>
+            <div class="text-xs text-gray-500 mb-3">September – November</div>
+            <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="inline-block bg-ayso-gold text-ayso-blue font-subhead font-bold text-sm px-5 py-2 rounded-full hover:bg-yellow-400 transition-colors">Register</a>
+          </div>
+        </div>
+
+        <!-- Spring Select -->
+        <div class="carousel-card bg-white rounded-2xl shadow-sm overflow-hidden card-hover">
+          <div class="h-40 bg-gradient-to-br from-purple-500 to-indigo-700 flex items-center justify-center">
+            <svg class="w-16 h-16 text-white/80" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div class="p-5">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-xs font-bold bg-purple-100 text-purple-800 px-2 py-0.5 rounded-full">Ages 10+</span>
+              <span class="text-xs font-bold bg-purple-100 text-purple-800 px-2 py-0.5 rounded-full">Competitive</span>
+            </div>
+            <h3 class="font-subhead font-bold text-lg text-ayso-blue">Spring Select</h3>
+            <p class="text-sm text-gray-600 mt-1 mb-4">A more competitive spring program for experienced players. Tryout-based team selection with inter-regional play.</p>
+            <div class="text-xs text-gray-500 mb-3">February – May</div>
+            <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="inline-block bg-ayso-gold text-ayso-blue font-subhead font-bold text-sm px-5 py-2 rounded-full hover:bg-yellow-400 transition-colors">Register</a>
+          </div>
+        </div>
+
+        <!-- Summer Futsal -->
+        <div class="carousel-card bg-white rounded-2xl shadow-sm overflow-hidden card-hover">
+          <div class="h-40 bg-gradient-to-br from-orange-400 to-red-600 flex items-center justify-center">
+            <svg class="w-16 h-16 text-white/80" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M12 4v16M2 12h20"/></svg>
+          </div>
+          <div class="p-5">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-xs font-bold bg-orange-100 text-orange-800 px-2 py-0.5 rounded-full">Ages 8+</span>
+            </div>
+            <h3 class="font-subhead font-bold text-lg text-ayso-blue">Summer Futsal</h3>
+            <p class="text-sm text-gray-600 mt-1 mb-4">Fast-paced, small-sided indoor soccer. Develops quick thinking, close ball control, and technical skills.</p>
+            <div class="text-xs text-gray-500 mb-3">June – August</div>
+            <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="inline-block bg-ayso-gold text-ayso-blue font-subhead font-bold text-sm px-5 py-2 rounded-full hover:bg-yellow-400 transition-colors">Register</a>
+          </div>
+        </div>
+
+        <!-- Advanced Play -->
+        <div class="carousel-card bg-white rounded-2xl shadow-sm overflow-hidden card-hover">
+          <div class="h-40 bg-gradient-to-br from-ayso-gold to-amber-600 flex items-center justify-center">
+            <svg class="w-16 h-16 text-ayso-blue/80" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/><path d="M6 5l6 6 6-6"/></svg>
+          </div>
+          <div class="p-5">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-xs font-bold bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full">Ages 10+</span>
+              <span class="text-xs font-bold bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full">Elite</span>
+            </div>
+            <h3 class="font-subhead font-bold text-lg text-ayso-blue">Advanced Play / All-Stars</h3>
+            <p class="text-sm text-gray-600 mt-1 mb-4">Tournament-level teams representing Region 1422 in Area, Section, and National competitions.</p>
+            <div class="text-xs text-gray-500 mb-3">Year-round tournaments</div>
+            <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="inline-block bg-ayso-gold text-ayso-blue font-subhead font-bold text-sm px-5 py-2 rounded-full hover:bg-yellow-400 transition-colors">Register</a>
+          </div>
+        </div>
+
+        <!-- EPIC -->
+        <div class="carousel-card bg-white rounded-2xl shadow-sm overflow-hidden card-hover">
+          <div class="h-40 bg-gradient-to-br from-teal-400 to-cyan-600 flex items-center justify-center">
+            <svg class="w-16 h-16 text-white/80" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="p-5">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-xs font-bold bg-teal-100 text-teal-800 px-2 py-0.5 rounded-full">All Ages</span>
+            </div>
+            <h3 class="font-subhead font-bold text-lg text-ayso-blue">EPIC Programs</h3>
+            <p class="text-sm text-gray-600 mt-1 mb-4">Extra Programs in the Community — clinics, camps, and special events throughout the year to keep skills sharp.</p>
+            <div class="text-xs text-gray-500 mb-3">Various dates</div>
+            <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="inline-block bg-ayso-gold text-ayso-blue font-subhead font-bold text-sm px-5 py-2 rounded-full hover:bg-yellow-400 transition-colors">Register</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dots -->
+      <div class="carousel-dots flex items-center justify-center gap-2 mt-6 pb-4"></div>
+    </div>
+  </section>
+
+  <!-- ═══ Program Comparison ═══ -->
+  <section class="py-12 bg-white">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="font-headline text-3xl text-ayso-blue mb-6 tracking-wide">At a Glance</h2>
+      <div class="overflow-x-auto -mx-6 px-6">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="border-b-2 border-ayso-blue">
+              <th class="text-left font-subhead font-bold text-ayso-blue py-3 pr-4">Program</th>
+              <th class="text-left font-subhead font-bold text-ayso-blue py-3 pr-4">Ages</th>
+              <th class="text-left font-subhead font-bold text-ayso-blue py-3 pr-4">Season</th>
+              <th class="text-left font-subhead font-bold text-ayso-blue py-3">Type</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-100">
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-3 pr-4 font-medium">5U Jamboree</td>
+              <td class="py-3 pr-4 text-gray-600">4–5</td>
+              <td class="py-3 pr-4 text-gray-600">Fall & Spring</td>
+              <td class="py-3"><span class="text-xs bg-green-100 text-green-800 px-2 py-0.5 rounded-full font-medium">Intro</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-3 pr-4 font-medium">Fall Core</td>
+              <td class="py-3 pr-4 text-gray-600">5–18</td>
+              <td class="py-3 pr-4 text-gray-600">Sep – Nov</td>
+              <td class="py-3"><span class="text-xs bg-blue-100 text-ayso-blue px-2 py-0.5 rounded-full font-medium">Core</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-3 pr-4 font-medium">Spring Select</td>
+              <td class="py-3 pr-4 text-gray-600">10+</td>
+              <td class="py-3 pr-4 text-gray-600">Feb – May</td>
+              <td class="py-3"><span class="text-xs bg-purple-100 text-purple-800 px-2 py-0.5 rounded-full font-medium">Competitive</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-3 pr-4 font-medium">Summer Futsal</td>
+              <td class="py-3 pr-4 text-gray-600">8+</td>
+              <td class="py-3 pr-4 text-gray-600">Jun – Aug</td>
+              <td class="py-3"><span class="text-xs bg-orange-100 text-orange-800 px-2 py-0.5 rounded-full font-medium">Skills</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-3 pr-4 font-medium">Advanced Play</td>
+              <td class="py-3 pr-4 text-gray-600">10+</td>
+              <td class="py-3 pr-4 text-gray-600">Year-round</td>
+              <td class="py-3"><span class="text-xs bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full font-medium">Elite</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-3 pr-4 font-medium">EPIC</td>
+              <td class="py-3 pr-4 text-gray-600">All</td>
+              <td class="py-3 pr-4 text-gray-600">Various</td>
+              <td class="py-3"><span class="text-xs bg-teal-100 text-teal-800 px-2 py-0.5 rounded-full font-medium">Camps</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Footer ═══ -->
+  <footer class="bg-ayso-blue text-white py-12">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <h4 class="font-subhead font-bold text-ayso-gold text-sm mb-3">AYSO Region 1422</h4>
+          <p class="text-sm text-white/70 leading-relaxed">23016 Lake Forest Dr, Ste A<br>PMB 151<br>Laguna Hills, CA 92653</p>
+        </div>
+        <div>
+          <h4 class="font-subhead font-bold text-ayso-gold text-sm mb-3">Get in Touch</h4>
+          <p class="text-sm text-white/70 leading-relaxed">
+            <a href="tel:+17143157450" class="hover:text-white transition-colors">(714) 315-7450</a><br>
+            <a href="mailto:rc@ayso1422.org" class="hover:text-white transition-colors">rc@ayso1422.org</a>
+          </p>
+        </div>
+        <div>
+          <h4 class="font-subhead font-bold text-ayso-gold text-sm mb-3">Links</h4>
+          <p class="text-sm text-white/70 leading-relaxed">
+            <a href="https://www.ayso.org/" target="_blank" rel="noopener" class="hover:text-white transition-colors">AYSO National</a><br>
+            <a href="https://www.facebook.com/ayso1422/" target="_blank" rel="noopener" class="hover:text-white transition-colors">Facebook</a><br>
+            <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="hover:text-white transition-colors">Sports Connect</a>
+          </p>
+        </div>
+      </div>
+      <div class="border-t border-white/20 mt-8 pt-6 text-center text-xs text-white/50">&copy; 2026 AYSO Region 1422 — Laguna Hills, CA. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- ═══ Bottom Navigation (Mobile) ═══ -->
+  <nav class="bottom-nav lg:hidden" aria-label="Main navigation">
+    <div class="flex items-center justify-around py-2">
+      <a href="index.html" class="flex flex-col items-center gap-0.5 px-3 py-1 text-xs font-medium">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        Home
+      </a>
+      <a href="programs.html" class="active flex flex-col items-center gap-0.5 px-3 py-1 text-xs font-medium" aria-current="page">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2 L14 8 L12 10 L10 8 Z M22 12 L16 14 L14 12 L16 10 Z M12 22 L10 16 L12 14 L14 16 Z M2 12 L8 10 L10 12 L8 14 Z" opacity="0.5"/></svg>
+        Programs
+      </a>
+      <a href="volunteers.html" class="flex flex-col items-center gap-0.5 px-3 py-1 text-xs font-medium">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Volunteers
+      </a>
+      <a href="https://sportsconnect.com/ayso/" target="_blank" rel="noopener" class="flex flex-col items-center gap-0.5 px-3 py-1 text-xs font-medium">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+        Login
+      </a>
+    </div>
+  </nav>
+
+  <script src="js/nav.js" defer></script>
+  <script src="js/carousel.js" defer></script>
+</body>
+</html>
